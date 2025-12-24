@@ -102,3 +102,27 @@ caption{
     font-weight: 600;
     align-self: flex-end;
 }
+.sign-up{
+    padding: 40px 200px;
+}
+.action{
+    padding: 40px 20px;
+    background-color: #3882F6;
+    color: #E5E7EB;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+}
+.btn{
+    color: #E5E7EB;
+    background-color:  #3882F6;
+    border: 2px solid #E5E7EB ;
+    border-radius: 10px;
+    padding: 10px 5px;
+}
+footer{
+        padding: 20px;
+        background-color:#1F2937;
+        color:#E5E7EB ;
+        text-align: center;
+}
